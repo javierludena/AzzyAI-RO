@@ -272,7 +272,7 @@ Ver `Changelog.txt` para historial completo.
 
 ### Sobre Este Fork
 
-Este es un **fork no oficial** del trabajo original de Dr. Azzy (SpenceKonde). El repositorio original no incluye una licencia formal.
+Este es un fork del trabajo original de Dr. Azzy (SpenceKonde).
 
 **Trabajo Original**: Copyright © Dr. Azzy
 **Este Fork**: Adaptaciones para Pre-Renewal y Arcadia RO por [@javierludena](https://github.com/javierludena)
