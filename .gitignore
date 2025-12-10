@@ -1,0 +1,48 @@
+# AzzyAI-RO .gitignore
+
+# Runtime data files (contienen IDs de cuentas específicas)
+data/*.txt
+data/*.lua
+!data/dummy.txt
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Logs (si se generan en el futuro)
+*.log
+AAIStartH.txt
+AAIStartM.txt
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Configuraciones personales de usuarios
+# (descomentar si quieres ignorar configs personalizadas)
+# H_Config.lua
+# M_Config.lua
+# H_Tactics.lua
+# M_Tactics.lua
+# A_Friends.lua
+
+# Temporary files
+*.tmp
+temp/
+tmp/
